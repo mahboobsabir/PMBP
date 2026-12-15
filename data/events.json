@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Free Eye Camp",
+    "date": "2027-01-20",
+    "location": "Christian Hospital, Taxila",
+    "hospital": "Christian Hospital Taxila",
+    "description": "Sample event: free eye screening and cataract assessment for the community. Replace with real events from the Taxila site.",
+    "image": "",
+    "link": ""
+  },
+  {
+    "title": "Maternal Health Awareness Day",
+    "date": "2027-02-08",
+    "location": "Memorial Christian Hospital, Sialkot",
+    "hospital": "Memorial Christian Hospital Sialkot",
+    "description": "Sample event: prenatal care talks and free check-ups for expecting mothers.",
+    "image": "",
+    "link": ""
+  },
+  {
+    "title": "Annual Board Meeting",
+    "date": "2026-11-15",
+    "location": "Presbyterian Church of Pakistan",
+    "hospital": "Presbyterian Medical Board",
+    "description": "Sample event: annual review of hospital operations and community health programs.",
+    "image": "",
+    "link": ""
+  }
+]

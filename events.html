@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Events | Presbyterian Medical Board</title>
+  <meta name="theme-color" content="#001b53" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Presbyterian Medical Board | Presbyterian Church of Pakistan" />
+  <meta property="og:description" content="Healthcare governing body of the Presbyterian Church of Pakistan, overseeing Christian Hospital Taxila and Memorial Christian Hospital Sialkot." />
+  <meta property="og:image" content="images/logo.png" />
+  <meta name="description" content="The Presbyterian Medical Board is the healthcare governing body of the Presbyterian Church of Pakistan, overseeing Christian Hospital Taxila and Memorial Christian Hospital Sialkot." />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="apple-touch-icon" href="images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="events">
+  <div id="preloader" aria-hidden="true">
+    <img src="images/logo.png" alt="" class="preloader-logo" />
+    <div class="preloader-bar"><span></span></div>
+  </div>
+
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="hero-bg"><span class="cross c1">✚</span><span class="cross c3">✚</span><span class="cross c5">✚</span></div>
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> All Events</nav>
+        <span class="eyebrow reveal">News &amp; Events</span>
+        <h1 class="reveal delay-1">All Events</h1>
+        <p class="reveal delay-2">Events from Christian Hospital Taxila, Memorial Christian Hospital Sialkot and the Presbyterian Medical Board. Search by title, place or hospital.</p>
+      </div>
+    </section>
+    <section class="section section-alt" id="all-events">
+      <div class="container">
+        <div class="search-panel reveal" id="search">
+          <div class="search-field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+            <input type="search" id="eventSearch" placeholder="Search events by title, place or hospital…" aria-label="Search events" />
+          </div>
+          <select id="eventHospital" aria-label="Filter by hospital"><option value="">All hospitals</option></select>
+          <div class="filter-bar" id="eventFilters">
+            <button class="chip active" data-filter="all">All</button>
+            <button class="chip" data-filter="upcoming">Upcoming</button>
+            <button class="chip" data-filter="past">Past</button>
+          </div>
+        </div>
+        <p class="result-count" id="eventCount"></p>
+        <div class="events-grid" id="eventsGrid" aria-live="polite">
+          <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+        </div>
+        <p class="data-source" id="eventsSource"></p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

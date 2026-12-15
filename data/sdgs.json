@@ -1,0 +1,8 @@
+[
+  { "number": 3, "title": "Good Health and Well-being", "color": "#4C9F38", "description": "General medicine, specialized eye care and blindness treatment, and community health programs across Punjab." },
+  { "number": 5, "title": "Gender Equality", "color": "#FF3A21", "description": "Prenatal and maternal care that protects the health of women and mothers." },
+  { "number": 4, "title": "Quality Education", "color": "#C5192D", "description": "Training of nurses, health workers and medical staff in our hospitals." },
+  { "number": 10, "title": "Reduced Inequalities", "color": "#DD1367", "description": "Affordable care for poor and marginalized communities, regardless of faith or background." },
+  { "number": 6, "title": "Clean Water and Sanitation", "color": "#26BDE2", "description": "Hygiene and sanitation awareness through community health outreach." },
+  { "number": 17, "title": "Partnerships for the Goals", "color": "#19486A", "description": "Long-standing ties with international partners such as the Presbyterian Church (USA)." }
+]
